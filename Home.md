@@ -8,3 +8,4 @@ Welcome to the hadoop3_source wiki!
 # goals
 * HDFS 전사공유(상반기)
 * 하둡 프로젝트 contribute (https://github.com/apache/hadoop)
+* self-branding
